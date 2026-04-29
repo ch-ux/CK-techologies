@@ -56,8 +56,8 @@ html {
 
 body {
   font-family: var(--font-body);
-  color: var(--navy);
-  background: var(--white);
+  color: var(--off-white);
+  background: var(--navy);
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -419,9 +419,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   padding: 0;
   position: relative;
   z-index: 10;
-  background: var(--off-white);
+  background: var(--navy);
   padding: 40px 0;
-  border-bottom: 1px solid var(--gray-200);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .stats-grid {
@@ -434,12 +434,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .stat-card {
-  background: var(--white);
+  background: var(--dark-card);
   border-radius: var(--radius-lg);
   padding: 40px 32px;
   text-align: center;
   box-shadow: var(--shadow-lg);
-  border: 1px solid var(--gray-100);
+  border: 1px solid rgba(255, 255, 255, 0.05);
   transition: var(--transition-base);
   position: relative;
   overflow: hidden;
@@ -482,7 +482,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-family: var(--font-display);
   font-size: 2.8rem;
   font-weight: 900;
-  color: var(--navy);
+  color: var(--white);
   line-height: 1;
   margin-bottom: 8px;
 }
@@ -494,13 +494,13 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .stat-label {
   font-size: 1rem;
   font-weight: 600;
-  color: var(--gray-600);
+  color: var(--gray-400);
 }
 
 /* ===== Courses ===== */
 .courses {
   padding: var(--section-padding);
-  background: var(--off-white);
+  background: var(--navy-light);
 }
 
 .section-header {
@@ -525,14 +525,14 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 2.8rem);
   font-weight: 800;
-  color: var(--navy);
+  color: var(--white);
   letter-spacing: -1px;
   margin-bottom: 12px;
 }
 
 .section-header p {
   font-size: 1.1rem;
-  color: var(--gray-600);
+  color: var(--gray-400);
   max-width: 550px;
   margin: 0 auto;
 }
@@ -544,11 +544,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .course-card {
-  background: var(--white);
+  background: var(--dark-card);
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-sm);
-  border: 1px solid var(--gray-100);
+  border: 1px solid rgba(255, 255, 255, 0.05);
   transition: var(--transition-base);
   position: relative;
 }
@@ -612,13 +612,13 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 800;
-  color: var(--navy);
+  color: var(--white);
   margin-bottom: 8px;
 }
 
 .course-card-body p {
   font-size: 0.88rem;
-  color: var(--gray-600);
+  color: var(--gray-400);
   line-height: 1.6;
   margin-bottom: 20px;
 }
@@ -821,7 +821,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .modal {
-  background: var(--white);
+  background: var(--navy-light);
   border-radius: var(--radius-lg);
   max-width: 480px;
   width: 100%;
@@ -829,6 +829,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   position: relative;
   animation: fadeInUp 0.4s var(--ease);
   box-shadow: var(--shadow-lg), var(--shadow-cyan);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .modal-close {
@@ -868,13 +869,13 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 800;
-  color: var(--navy);
+  color: var(--white);
   margin-bottom: 8px;
 }
 
 .modal p {
   font-size: 0.95rem;
-  color: var(--gray-600);
+  color: var(--gray-400);
   margin-bottom: 28px;
   line-height: 1.6;
 }
@@ -888,7 +889,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .modal-form input {
   width: 100%;
   padding: 14px 18px;
-  border: 1.5px solid var(--gray-200);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  background: var(--navy);
+  color: var(--white);
   border-radius: 10px;
   font-size: 0.95rem;
   font-family: var(--font-body);
@@ -969,7 +972,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* ===== Testimonials ===== */
 .testimonials {
   padding: var(--section-padding);
-  background: var(--white);
+  background: var(--navy);
 }
 
 .testimonials-grid {
@@ -979,11 +982,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .testimonial-card {
-  background: var(--off-white);
+  background: var(--dark-card);
   padding: 40px 32px;
   border-radius: var(--radius-lg);
   position: relative;
-  border: 1px solid var(--gray-100);
+  border: 1px solid rgba(255, 255, 255, 0.05);
   transition: var(--transition-base);
 }
 
@@ -995,7 +998,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 .testimonial-quote {
   font-size: 1.05rem;
-  color: var(--gray-600);
+  color: var(--gray-200);
   line-height: 1.7;
   margin-bottom: 32px;
   font-style: italic;
@@ -1036,20 +1039,20 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 .testimonial-info h4 {
   font-size: 1rem;
-  color: var(--navy);
+  color: var(--white);
   font-weight: 700;
   margin-bottom: 4px;
 }
 
 .testimonial-info p {
   font-size: 0.85rem;
-  color: var(--gray-600);
+  color: var(--gray-400);
 }
 
 /* ===== FAQ ===== */
 .faq {
   padding: var(--section-padding);
-  background: var(--off-white);
+  background: var(--navy-light);
 }
 
 .faq-list {
@@ -1061,9 +1064,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .faq-item {
-  background: var(--white);
+  background: var(--dark-card);
   border-radius: var(--radius);
-  border: 1px solid var(--gray-200);
+  border: 1px solid rgba(255, 255, 255, 0.05);
   overflow: hidden;
   transition: var(--transition-base);
 }
@@ -1083,12 +1086,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   justify-content: space-between;
   align-items: center;
   cursor: pointer;
-  background: var(--white);
+  background: var(--dark-card);
 }
 
 .faq-question h3 {
   font-size: 1.1rem;
-  color: var(--navy);
+  color: var(--white);
   font-weight: 600;
   padding-right: 24px;
 }
@@ -1181,7 +1184,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 .contact-detail-item h4 {
   font-size: 0.9rem;
-  color: var(--gray-600);
+  color: var(--gray-400);
   text-transform: uppercase;
   letter-spacing: 1px;
   margin-bottom: 4px;
@@ -1189,17 +1192,17 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 .contact-detail-item p {
   font-size: 1.05rem;
-  color: var(--navy);
+  color: var(--white);
   font-weight: 600;
   margin: 0;
 }
 
 .contact-form-wrapper {
-  background: var(--off-white);
+  background: var(--dark-card);
   padding: 48px;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  border: 1px solid var(--gray-100);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .contact-form {
@@ -1217,20 +1220,21 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .form-group label {
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--navy);
+  color: var(--white);
 }
 
 .form-group input,
 .form-group textarea {
   width: 100%;
   padding: 14px 18px;
-  border: 1.5px solid var(--gray-200);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
   border-radius: 10px;
   font-size: 0.95rem;
   font-family: var(--font-body);
   transition: var(--transition-fast);
   outline: none;
-  background: var(--white);
+  background: var(--navy);
+  color: var(--white);
 }
 
 .form-group input:focus,
@@ -1258,12 +1262,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .contact-success h3 {
   font-family: var(--font-display);
   font-size: 1.8rem;
-  color: var(--navy);
+  color: var(--white);
   margin-bottom: 12px;
 }
 
 .contact-success p {
-  color: var(--gray-600);
+  color: var(--gray-400);
   font-size: 1rem;
 }
 
